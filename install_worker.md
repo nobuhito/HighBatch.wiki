@@ -17,7 +17,7 @@ HighBatchサービスが登録されるので、管理者としてサービス�
 ## 起動の確認
 
 Webブラウザで `http://localhost:8081/conf` へアクセスすると設定内容がJSON形式で表示されれば起動OK  
-![install_master_1](install_worker_1.png)
+![install_worker_1](/nobuhito/HighBatch/blob/master/doc/install_worker_1.png)
 
 ## Config.tomlについて
 
