@@ -21,21 +21,26 @@ config.tomlの内容については以下を参考にしてください。
 
 ```
 [Master]
-  Host = "highbatch" # Workerから見たMasterサーバーのホスト名（今回はMasterなのでインストールしたホストの名前）
-  Port = "8081"      # Workerから接続するMasterサーバーのポート （Workerからアクセスするポート）
+  # Workerから見たMasterサーバーのホスト名（今回はMasterなのでインストールしたホストの名前）
+  Host = "highbatch"
+  # Workerから接続するMasterサーバーのポート （Workerからアクセスするポート）
+  Port = "8081"
 
 [Worker]
-  Host = "highbatch" # Workerのホスト名（MasterでTaskを実行しない場合は不要ですがMaster.Hostと同じ値にしてください）
-  Port = "8081"      # Workerのポート（MasterでTaskを実行しない場合は不要ですがMaster.Hostと同じ値にしてください）
-  LogLevel = 0       # 0:自動設定 1:info以上 2:alert以上 3: errorのみ
-  IsMaster = true    # Masterにする場合はtrueにしてください
+  # Workerのホスト名（MasterでTaskを実行しない場合はMaster.Hostと同じ値）
+  Host = "highbatch" 
+  # Workerのホスト名（MasterでTaskを実行しない場合はMaster.Hostと同じ値）
+  Port = "8081"
+  # 0:自動設定 1:info以上 2:alert以上 3: errorのみ
+  LogLevel = 0
+  # Masterにする場合はtrueにしてください
+  IsMaster = true
 
-[notify.mailInfo] # タスクが正常終了しなかった場合のメール送信が不要でしたらこの項目は追加する必要ありません
+# タスクが正常終了しなかった場合のメール送信が不要でしたら
+# 以下の項目は追加する必要ありません
+[notify.mailInfo] 
   fromAddress = "from@example.com" # メール送信元
   toAddress = ["to@example.com"]   # メール送信先
   host = "example.com"             # SMTPホスト
   port = "25"                      # SMTPポート
 ```
-
-
-
