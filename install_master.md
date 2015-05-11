@@ -15,7 +15,7 @@ go build main.go
 GitHubよりHighBatchをクローンしconfig.tomlを調整し、不足しているGoのライブラリを入れてからmain.goをビルドしてバイナリを起動させるだけです。
 
 起動させた後、http://localhost:8081/へアクセスしてHighBatchの画面が表示されたらMasterのインストールは成功です。
-![install_master_1](install_master_1.png)
+![install_master_1](/nobuhito/HighBatch/blob/master/doc/install_master_1.png)
 
 config.tomlの内容については以下を参考にしてください。
 
